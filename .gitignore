@@ -2,3 +2,5 @@ data/raw/*.tif
 data/raw/*.zip
 data/raw/*.pbf
 __pycache__/
+*.gpkg-wal
+*.gpkg-shm
