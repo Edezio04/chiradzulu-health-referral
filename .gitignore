@@ -4,3 +4,5 @@ data/raw/*.pbf
 __pycache__/
 *.gpkg-wal
 *.gpkg-shm
+*.gpkg-wal
+*.gpkg-shm
