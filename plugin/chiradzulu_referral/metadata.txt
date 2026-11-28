@@ -1,0 +1,12 @@
+[general]
+name=Chiradzulu Emergency Health Referral
+qgisMinimumVersion=3.28
+description=Emergency referral routing and accessibility analysis for Chiradzulu District, Malawi
+about=GeoPackage-driven plugin. (1) Finds the fastest road route from a patient location to the nearest functional health facility (shortest-path analysis). (2) Shows 15/30/60 minute service areas (network analysis). (3) Reports population within each travel-time band (accessibility analysis).
+version=0.1
+author=Group 21
+email=group21@example.com
+tracker=https://github.com/Edezio04/chiradzulu-health-referral/issues
+repository=https://github.com/Edezio04/chiradzulu-health-referral
+tags=health,network,routing,accessibility,malawi
+experimental=True
